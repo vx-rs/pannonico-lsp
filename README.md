@@ -71,5 +71,10 @@ integration reports. Read [SUPPORT.md](SUPPORT.md) first. Suspected
 vulnerabilities use the shared private process in [SECURITY.md](SECURITY.md),
 not a public issue.
 
-Pannonico Free is available under either included PolyForm license, at your
-option. See [LICENSE](LICENSE).
+New releases use Sustainable Commercial License 1.0. You may use Free features for commercial
+work if your business or freelance practice had less than USD 10,000 in total
+turnover in its last completed financial year. At USD 10,000 or more, or to use
+any Pro feature, you need a paid Pro license. You can also buy Pro to support
+the project. Previously published betas keep the terms supplied with them.
+Read [the full license](LICENSE). For an older language server, open the
+`LICENSE` file at its release tag.
